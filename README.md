@@ -2,7 +2,7 @@
 
 Shared-memory (**OpenMP**), distributed-memory (**MPI**), and GPU (**OpenACC** & **CUDA**) parallelization, performance modeling, and hardware profiling of two computational physics simulations.
 
-Developed by **[Joel Sánchez](https://github.com/Joel-sc04)** and **Rubén Moreno** as part of the *Parallel Programming* coursework in the MSc in Modelling for Science and Engineering (UAB).
+Developed by **[Joel Sánchez](https://github.com/Joel-sc04)** and **[Rubén Moreno](https://github.com/rubenmoreno08)** as part of the *Parallel Programming* coursework in the MSc in Modelling for Science and Engineering (UAB).
 
 ---
 
