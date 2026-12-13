@@ -1,0 +1,16 @@
+# Compiled binaries & objects
+*.o
+*.out
+*.exe
+laplacemp_omp
+laplacemp_mpi
+laplace_acc
+extinguishing_omp
+extinguishing_mpi
+extinguishing_cuda
+
+# Profiling & cluster logs
+*.nsys-rep
+*.ncu-rep
+slurm-*.out
+.DS_Store
